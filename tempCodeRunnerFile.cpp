@@ -1,0 +1,1 @@
+"Jumlah buku di rak: "
